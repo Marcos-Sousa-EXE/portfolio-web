@@ -31,6 +31,10 @@
             border-radius: 8px; padding: 16px; }
         .feature-box h3 { color: var(--heading); font-size: .95rem; margin-bottom: 8px; }
         .feature-box p { font-size: .85rem; color: var(--muted); line-height: 1.4; }
+        .feature-box .tag { display: inline-block; font-size: .7rem; color: var(--green);
+            border: 1px solid rgba(63,185,80,.35); border-radius: 20px; padding: 2px 8px; margin-bottom: 8px; }
+        .feature-box .stack { color: var(--purple); font-size: .78rem; margin-top: 8px; }
+        .about { font-size: .9rem; line-height: 1.5; margin-bottom: 24px; }
         .feature-box a { color: var(--blue); font-size: .85rem; display: inline-block; margin-top: 8px; }
         .tech-stack { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
         .badge { background: rgba(88,166,255,.1); color: var(--blue);
@@ -61,26 +65,31 @@
             </div>
         </div>
 
+        <div class="section-title">Sobre mim</div>
+        <p class="about">Mais de 7 anos em atendimento ao cliente, logística e controle de estoque — no varejo, na MagaLog e na farmácia da Santa Casa de Atibaia. Hoje estudo Engenharia de Software e uso Python, SQL e Excel para automatizar as tarefas manuais que eu fazia nesses trabalhos.</p>
+
         <div class="section-title">Projetos</div>
         <div class="card-grid">
             <div class="feature-box">
-                <h3>Análise de chamados com Pandas</h3>
-                <p>Script em Python que organiza dados de atendimento e gera gráficos de chamados e tempo de resposta por categoria.</p>
-                <a href="https://github.com/Marcos-Sousa-EXE" target="_blank" rel="noopener">Ver no GitHub</a>
+                <span class="tag">Farmácia hospitalar · Logística</span>
+                <h3>Auditoria de estoque automatizada</h3>
+                <p>Compara a contagem física com o sistema, aponta divergências em R$, estoque crítico e lotes perto do vencimento, e gera um relatório em Excel formatado.</p>
+                <p class="stack">Python · Pandas · openpyxl · SQL</p>
+                <a href="https://github.com/Marcos-Sousa-EXE/excel-automation-reports" target="_blank" rel="noopener">Ver no GitHub →</a>
             </div>
             <div class="feature-box">
-                <h3>Relatórios de suporte em SQL</h3>
-                <p>Tabela de chamados e consulta que calcula tempo médio de resposta e satisfação por agente.</p>
-                <a href="https://github.com/Marcos-Sousa-EXE" target="_blank" rel="noopener">Ver no GitHub</a>
+                <span class="tag">Varejo · Pós-venda</span>
+                <h3>Análise de atendimento (SAC)</h3>
+                <p>Indicadores de 240 chamados: tempo médio de resolução, SLA, CSAT e reabertura, com gráficos por categoria, canal e agente.</p>
+                <p class="stack">Python · Pandas · Seaborn · SQL</p>
+                <a href="https://github.com/Marcos-Sousa-EXE/Python-Suporte-An-lise-com-Pandas" target="_blank" rel="noopener">Ver no GitHub →</a>
             </div>
             <div class="feature-box">
-                <h3>Automação de planilhas</h3>
-                <p>Geração de relatórios em Excel com Python e openpyxl.</p>
-                <a href="https://github.com/Marcos-Sousa-EXE" target="_blank" rel="noopener">Ver no GitHub</a>
-            </div>
-            <div class="feature-box">
+                <span class="tag">Web</span>
                 <h3>Este portfólio</h3>
                 <p>Página feita com HTML e CSS, responsiva para celular e computador.</p>
+                <p class="stack">HTML · CSS</p>
+                <a href="https://github.com/Marcos-Sousa-EXE/portfolio-web" target="_blank" rel="noopener">Ver no GitHub →</a>
             </div>
         </div>
 
