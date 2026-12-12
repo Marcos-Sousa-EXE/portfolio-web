@@ -49,11 +49,31 @@
         .btn-secondary { background: #21262d; color: var(--text); border: 1px solid var(--border); }
         .btn:hover { opacity: .9; }
         .btn:focus-visible, .feature-box a:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+        .github-stats { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+        .lang-bar { display: flex; height: 8px; border-radius: 4px; overflow: hidden; margin-bottom: 8px; background: var(--border); }
+        .lang-legend { display: flex; flex-wrap: wrap; gap: 12px; font-size: .78rem; color: var(--muted); margin-bottom: 16px; }
+        .repos-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 8px; }
+        .repo-card { display: flex; flex-direction: column; background: var(--bg); border: 1px solid var(--border);
+            border-radius: 8px; padding: 14px; text-decoration: none; color: var(--text); transition: border-color .15s; }
+        .repo-card:hover { border-color: var(--blue); }
+        .repo-card:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+        .repo-name { color: var(--blue); font-size: .9rem; margin-bottom: 6px; word-break: break-word; }
+        .repo-desc { font-size: .8rem; color: var(--muted); line-height: 1.4; flex: 1; margin-bottom: 10px; }
+        .repo-meta { display: flex; flex-wrap: wrap; gap: 12px; font-size: .72rem; color: var(--muted); }
+        .repo-lang { display: inline-flex; align-items: center; gap: 5px; }
+        .lang-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+        .repos-status { font-size: .78rem; color: var(--muted); margin-bottom: 24px; }
+        .repos-error { color: #f85149; }
+        .skeleton { background: var(--bg); border: 1px solid var(--border); border-radius: 8px; height: 96px;
+            animation: pulse 1.2s ease-in-out infinite; }
+        @keyframes pulse { 50% { opacity: .5; } }
+        @media (prefers-reduced-motion: reduce) { .skeleton { animation: none; } }
         @media (max-width: 600px) {
-            .card-grid { grid-template-columns: 1fr; }
+            .card-grid, .repos-grid { grid-template-columns: 1fr; }
             .header { flex-direction: column; text-align: center; }
         }
     </style>
+    <script type="module" src="js/main.js"></script>
 </head>
 <body>
     <main class="container">
@@ -87,17 +107,28 @@
             <div class="feature-box">
                 <span class="tag">Web</span>
                 <h3>Este portfólio</h3>
-                <p>Página feita com HTML e CSS, responsiva para celular e computador.</p>
-                <p class="stack">HTML · CSS</p>
+                <p>Página responsiva que busca meus repositórios ao vivo pela API REST do GitHub, com tipagem estrita e tratamento de erros.</p>
+                <p class="stack">TypeScript · HTML · CSS · API do GitHub</p>
                 <a href="https://github.com/Marcos-Sousa-EXE/portfolio-web" target="_blank" rel="noopener">Ver no GitHub →</a>
             </div>
         </div>
 
+        <div class="section-title">Repositórios no GitHub</div>
+        <div class="github-stats" id="github-stats"></div>
+        <div id="repos-languages"></div>
+        <div class="repos-grid" id="repos-list" aria-live="polite">
+            <div class="skeleton"></div><div class="skeleton"></div>
+        </div>
+        <p class="repos-status" id="repos-status">Carregando repositórios…</p>
+
         <div class="section-title">Ferramentas</div>
         <div class="tech-stack">
             <span class="badge badge-purple">SQL</span>
+            <span class="badge badge-purple">TypeScript</span>
+            <span class="badge badge-purple">JavaScript</span>
+            <span class="badge badge-purple">C#</span>
             <span class="badge badge-green">HTML5 / CSS3</span>
-            <span class="badge">Python e Pandas</span>
+            <span class="badge">Python</span>
             <span class="badge">Power BI</span>
             <span class="badge">Excel avançado</span>
             <span class="badge">Git e GitHub</span>
