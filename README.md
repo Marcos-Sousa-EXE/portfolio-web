@@ -17,7 +17,8 @@ src/
   github.ts   # cliente da API: tipos (interfaces), requisições e erros
   main.ts     # monta a seção "Repositórios no GitHub" na página
 js/           # JavaScript gerado pelo TypeScript (é o que o navegador carrega)
-index.html    # página e estilos
+index.html    # estrutura da página
+style.css     # estilos (modo escuro no estilo do GitHub)
 ```
 
 ## Como rodar
