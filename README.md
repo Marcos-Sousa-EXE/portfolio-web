@@ -34,3 +34,7 @@ Depois, abra o `index.html` com um servidor local (por exemplo, a extensão Live
 ## Tecnologias
 
 TypeScript · HTML · CSS · API REST do GitHub
+
+## Licença
+
+Código sob a licença MIT. Veja o arquivo [LICENSE](LICENSE).
